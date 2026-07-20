@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel de Vendas — Chart.js</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Painel de Vendas</h1>
+    <p>Dashboard interativo construído com <strong>Chart.js</strong> — biblioteca JavaScript para gráficos.</p>
+    <button id="refresh-btn">🔄 Atualizar dados</button>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <h2>Vendas por Mês</h2>
+      <canvas id="chart-bar"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Crescimento Acumulado</h2>
+      <canvas id="chart-line"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Vendas por Categoria</h2>
+      <canvas id="chart-doughnut"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Comparativo Regional</h2>
+      <canvas id="chart-radar"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com HTML, CSS, JavaScript e <a href="https://www.chartjs.org/" target="_blank" rel="noopener">Chart.js</a>.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
